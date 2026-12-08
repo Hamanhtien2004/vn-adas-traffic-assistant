@@ -1,0 +1,10 @@
+{
+  "name": "VN-ADAS Trợ lý Lái xe & Cảnh báo Cam AI",
+  "short_name": "VN-ADAS",
+  "description": "Trợ lý lái xe thông minh Edge AI, dẫn đường tuân thủ luật giao thông Việt Nam & cảnh báo Camera phạt nguội",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#090d16"
+}

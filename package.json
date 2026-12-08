@@ -1,0 +1,31 @@
+{
+  "name": "vn-adas-traffic-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ứng dụng Trợ lý Lái xe Thông minh (ADAS) & Dẫn đường Tuân thủ Luật Giao thông Việt Nam",
+  "scripts": {
+    "dev:web": "vite --port 5173 --host",
+    "dev:api": "node --experimental-strip-types server/index.ts",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173 --host",
+    "test": "vitest run",
+    "test:py": "python -m unittest discover -s ai_pipeline/tests -p \"test_*.py\""
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.14",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

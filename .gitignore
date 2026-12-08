@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+server/data/*.db
+server/data/*.db-*
+graphify-out/
+__pycache__/
+*.pyc
+.DS_Store
