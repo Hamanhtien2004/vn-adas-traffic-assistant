@@ -1,0 +1,207 @@
+import type { AiCameraRecord } from './directionalGeofencing.ts';
+
+/**
+ * Verified Hanoi AI Traffic Surveillance & Penalty Camera Dataset (Phạt nguội Hà Nội).
+ * Includes multi-directional cameras at major 4-way intersections (Mai Dịch, Phạm Hùng - Tôn Thất Thuyết)
+ * so the ±30° Bearing Filter proves zero false alerts from opposite lanes or cross streets.
+ */
+export const HANOI_SEED_CAMERAS: AiCameraRecord[] = [
+  {
+    camera_id: '11111111-1111-4111-8111-000000000001',
+    latitude: 21.0365,
+    longitude: 105.7892,
+    bearing_angle: 115, // Faces traffic coming from Cầu Giấy -> Xuân Thủy (~295°)
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Cầu Giấy – Xuân Thủy (Nút Trần Thái Tông)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000002',
+    latitude: 21.0366,
+    longitude: 105.7892,
+    bearing_angle: 295, // Opposite lane (Xuân Thủy -> Cầu Giấy)
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Xuân Thủy – Cầu Giấy (Chiều ngược lại)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000003',
+    latitude: 21.0371,
+    longitude: 105.7801,
+    bearing_angle: 93, // Faces Westbound traffic on Xuân Thủy approaching Mai Dịch (~273°)
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 50,
+    road_name: 'Ngã tư Xuân Thủy – Phạm Hùng (Mai Dịch)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000004',
+    latitude: 21.0373,
+    longitude: 105.7795,
+    bearing_angle: 0, // Cross-traffic from Phạm Văn Đồng heading South
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Ngã tư Mai Dịch (Hướng Phạm Văn Đồng)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000005',
+    latitude: 21.0371,
+    longitude: 105.7794,
+    bearing_angle: 273, // Opposite Eastbound traffic from Hồ Tùng Mậu
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 50,
+    road_name: 'Hồ Tùng Mậu – Mai Dịch (Chiều ngược)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000006',
+    latitude: 21.0328,
+    longitude: 105.7795,
+    bearing_angle: 0, // Speed enforcement gantry on Phạm Hùng facing Southbound (180°)
+    camera_type: 2,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Phạm Hùng – Đối diện ĐH Thương Mại / Mỹ Đình',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000007',
+    latitude: 21.0288,
+    longitude: 105.7795,
+    bearing_angle: 0, // Faces Southbound riders approaching Phạm Hùng - Tôn Thất Thuyết (180°)
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Ngã tư Phạm Hùng – Tôn Thất Thuyết',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000008',
+    latitude: 21.0288,
+    longitude: 105.7797,
+    bearing_angle: 180, // Opposite Northbound lane on Phạm Hùng
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Phạm Hùng – Tôn Thất Thuyết (Chiều ngược lại)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000009',
+    latitude: 21.0287,
+    longitude: 105.7801,
+    bearing_angle: 90, // Cross-street camera looking East along Tôn Thất Thuyết
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 50,
+    road_name: 'Phố Tôn Thất Thuyết – Phạm Hùng',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000010',
+    latitude: 21.0282,
+    longitude: 105.7784,
+    bearing_angle: 28, // Cấm dừng đỗ trước cổng Bến xe Mỹ Đình
+    camera_type: 3,
+    speed_limit_moto: 40,
+    speed_limit_car: 40,
+    road_name: 'Cổng Bến xe Mỹ Đình (Giám sát dừng đỗ)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000011',
+    latitude: 21.0221,
+    longitude: 105.7812,
+    bearing_angle: 350, // Phạm Hùng - Dương Đình Nghệ (Keangnam)
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Ngã tư Phạm Hùng – Dương Đình Nghệ (Keangnam)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000012',
+    latitude: 21.0168,
+    longitude: 105.7848,
+    bearing_angle: 335, // Phạm Hùng - Mễ Trì
+    camera_type: 2,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Ngã tư Phạm Hùng – Mễ Trì',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000013',
+    latitude: 21.0076,
+    longitude: 105.7942,
+    bearing_angle: 320, // Nút giao Trung Hòa - Trần Duy Hưng
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Nút giao Trung Hòa – Trần Duy Hưng',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000014',
+    latitude: 21.0089,
+    longitude: 105.7985,
+    bearing_angle: 245,
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Trần Duy Hưng – Hoàng Minh Giám',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000015',
+    latitude: 20.9935,
+    longitude: 105.8041,
+    bearing_angle: 325,
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 60,
+    road_name: 'Ngã tư Khuất Duy Tiến – Nguyễn Trãi (Thanh Xuân)',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000016',
+    latitude: 21.0462,
+    longitude: 105.7802,
+    bearing_angle: 0,
+    camera_type: 2,
+    speed_limit_moto: 60,
+    speed_limit_car: 60,
+    road_name: 'Phạm Văn Đồng – Hoàng Quốc Việt',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000017',
+    latitude: 21.0074,
+    longitude: 105.8415,
+    bearing_angle: 180,
+    camera_type: 1,
+    speed_limit_moto: 50,
+    speed_limit_car: 50,
+    road_name: 'Ngã tư Giải Phóng – Đại Cồ Việt',
+    is_verified: 1,
+  },
+  {
+    camera_id: '11111111-1111-4111-8111-000000000018',
+    latitude: 21.0692,
+    longitude: 105.8086,
+    bearing_angle: 185,
+    camera_type: 2,
+    speed_limit_moto: 60,
+    speed_limit_car: 80,
+    road_name: 'Võ Chí Công – Xuân La (Hướng Cầu Nhật Tân)',
+    is_verified: 1,
+  },
+];
