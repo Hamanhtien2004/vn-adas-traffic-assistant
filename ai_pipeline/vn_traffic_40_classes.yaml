@@ -1,0 +1,49 @@
+# Vietnam Traffic Sign & Signal Dataset Configuration (QCVN 41:2019/BGTVT)
+# Phase 1 Deliverable: 40 standardized classes for YOLOv8n / YOLOv11n Edge AI
+path: ./datasets/vn_traffic
+train: images/train
+val: images/val
+test: images/test
+
+nc: 40
+names:
+  0: P.102_cam_di_nguoc_chieu
+  1: P.103a_cam_oto
+  2: P.104_cam_xe_may
+  3: P.106a_cam_xe_tai
+  4: P.123a_cam_re_trai
+  5: P.123b_cam_re_phai
+  6: P.124a_cam_quay_dau
+  7: P.124b_cam_oto_quay_dau
+  8: P.125_cam_vuot
+  9: P.127_30_toc_do_30
+  10: P.127_40_toc_do_40
+  11: P.127_50_toc_do_50
+  12: P.127_60_toc_do_60
+  13: P.127_70_toc_do_70
+  14: P.127_80_toc_do_80
+  15: P.128_cam_bop_coi
+  16: P.130_cam_dung_va_do_xe
+  17: P.131a_cam_do_xe
+  18: DP.133_het_cam_vuot
+  19: DP.134_het_han_che_toc_do_toi_da
+  20: DP.135_het_tat_ca_cac_lenh_cam
+  21: R.301a_huong_di_thang_phai_theo
+  22: R.301d_huong_re_phai_phai_theo
+  23: R.301e_huong_re_trai_phai_theo
+  24: R.303_noi_giao_nhau_chay_theo_vong_xuyen
+  25: R.407a_duong_mot_chieu
+  26: R.411_huong_di_tren_moi_lan_duong
+  27: R.412_lan_xe_may
+  28: R.412_lan_oto
+  29: R.412_lan_xe_buyt
+  30: R.415_gop_lan_duong_theo_phuong_tien
+  31: R.420_khu_dong_dan_cu
+  32: R.421_het_khu_dong_dan_cu
+  33: W.205a_duong_giao_nhau
+  34: W.207a_giao_nhau_voi_duong_khong_uu_tien
+  35: W.224_duong_nguoi_di_bo_cat_ngang
+  36: S.509_duoc_re_phai_den_do
+  37: TL_RED
+  38: TL_YELLOW
+  39: TL_GREEN
